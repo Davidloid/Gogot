@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://halu60bb27jr"]
 
-[ext_resource type="Script" uid="uid://kqantrouhfvn" path="res://scripts/Main.cs" id="1_ig7tw"]
-[ext_resource type="Script" uid="uid://dowlxcbqkylak" path="res://scripts/GiftBoxView.cs" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://kqantrouhfvn" path="res://scripts/packing/Main.cs" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://dowlxcbqkylak" path="res://scripts/packing/GiftBoxView.cs" id="2_0xm2m"]
 
 [node name="Main" type="Node2D" unique_id=455654244]
 script = ExtResource("1_ig7tw")
