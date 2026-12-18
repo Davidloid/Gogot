@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://foef5ghmnfx3"]
+
+[ext_resource type="Script" uid="uid://buuwankixfkly" path="res://Base location/scripts/interactables/DoorPortal.cs" id="1_ecmb1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2msso"]
+size = Vector2(32, 32)
+
+[node name="DoorPortal" type="Area2D" unique_id=1144033600]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_ecmb1")
+
+[node name="Visual" type="Node2D" parent="." unique_id=1048440338]
+
+[node name="Placeholder" type="ColorRect" parent="Visual" unique_id=805556224]
+offset_left = -12.0
+offset_top = -32.0
+offset_right = 12.0
+color = Color(0, 1, 0, 1)
+
+[node name="Sprite" type="Sprite2D" parent="Visual" unique_id=218538386]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1664444927]
+position = Vector2(0, -16)
+shape = SubResource("RectangleShape2D_2msso")

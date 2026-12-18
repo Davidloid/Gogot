@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://2k4306uftkvt"]
+
+[ext_resource type="Script" uid="uid://rgq6rxlttnnx" path="res://Base location/scripts/locations/LocationBase.cs" id="1_vjjw1"]
+[ext_resource type="PackedScene" uid="uid://dsc4wjwp28m3" path="res://Base location/scenes/player/player.tscn" id="2_onms1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onms1"]
+size = Vector2(640, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ijwj"]
+size = Vector2(640, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vfdvs"]
+size = Vector2(16, 360)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6j7gd"]
+size = Vector2(16, 360)
+
+[node name="LocationBase" type="Node2D" unique_id=2028874844 node_paths=PackedStringArray("Player", "SpawnPoints")]
+script = ExtResource("1_vjjw1")
+Player = NodePath("Entities/Player")
+SpawnPoints = NodePath("SpawnPoints")
+
+[node name="Floor" type="ColorRect" parent="." unique_id=1545578]
+offset_top = -1.0
+offset_right = 640.0
+offset_bottom = 359.0
+color = Color(0.59000003, 0.795, 1, 1)
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=1158552980]
+collision_mask = 0
+
+[node name="WallTop" type="CollisionShape2D" parent="Walls" unique_id=1638317001]
+position = Vector2(320, -8)
+shape = SubResource("RectangleShape2D_onms1")
+
+[node name="WallBottom" type="CollisionShape2D" parent="Walls" unique_id=1333458649]
+position = Vector2(320, 368)
+shape = SubResource("RectangleShape2D_8ijwj")
+
+[node name="WallLeft" type="CollisionShape2D" parent="Walls" unique_id=404726859]
+position = Vector2(-8, 180)
+shape = SubResource("RectangleShape2D_vfdvs")
+
+[node name="WallRight" type="CollisionShape2D" parent="Walls" unique_id=697231025]
+position = Vector2(648, 180)
+shape = SubResource("RectangleShape2D_6j7gd")
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1225345983]
+
+[node name="default" type="Marker2D" parent="SpawnPoints" unique_id=1642777092]
+position = Vector2(320, 300)
+
+[node name="Entities" type="Node2D" parent="." unique_id=1623914079]
+y_sort_enabled = true
+
+[node name="Player" parent="Entities" unique_id=1899094525 instance=ExtResource("2_onms1")]
+position = Vector2(320, 300)

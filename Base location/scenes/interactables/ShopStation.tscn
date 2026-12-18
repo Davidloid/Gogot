@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://blustx508fkn"]
+
+[ext_resource type="PackedScene" uid="uid://dt6wbco4l2ulc" path="res://Base location/scenes/ui/ShopMenu.tscn" id="1_4sdue"]
+[ext_resource type="Script" uid="uid://d1y8cyljl84rr" path="res://Base location/scripts/interactables/ShopStation.cs" id="1_o6wso"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kbsu4"]
+size = Vector2(40, 28)
+
+[node name="ShopStation" type="Area2D" unique_id=326464807]
+visible = false
+script = ExtResource("1_o6wso")
+
+[node name="Visual" type="Node2D" parent="." unique_id=1479929635]
+
+[node name="Placeholder" type="ColorRect" parent="Visual" unique_id=451282101]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sprite" type="Sprite2D" parent="Visual" unique_id=938646212]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1665093708]
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_kbsu4")
+
+[node name="ShopMenu" parent="." unique_id=622988348 instance=ExtResource("1_4sdue")]

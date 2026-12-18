@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dwaje76gl7p2q"]
+
+[ext_resource type="PackedScene" uid="uid://2k4306uftkvt" path="res://Base location/scenes/location/LocationBase.tscn" id="1_rhogq"]
+[ext_resource type="PackedScene" uid="uid://foef5ghmnfx3" path="res://Base location/scenes/interactables/DoorPortal.tscn" id="2_ap8k3"]
+
+[node name="LocationBase" unique_id=2028874844 instance=ExtResource("1_rhogq")]
+
+[node name="from_sample" type="Marker2D" parent="SpawnPoints" parent_id_path=PackedInt32Array(1225345983) index="1" unique_id=1835594566]
+position = Vector2(50, 50)
+
+[node name="DoorPortal" parent="Entities" parent_id_path=PackedInt32Array(1623914079) index="1" unique_id=1144033600 instance=ExtResource("2_ap8k3")]
+position = Vector2(40, 180)
+TargetScenePath = "uid://briqebluco7x2"
+TargetSpawnId = "from_second"

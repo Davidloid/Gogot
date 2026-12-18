@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cmvgff0ial30j"]
+
+[ext_resource type="Script" uid="uid://b5k7vmfh1q5q6" path="res://Base location/scripts/interactables/PickupItem.cs" id="1_oqwge"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kbsu4"]
+
+[node name="PickupItem" type="Area2D" unique_id=477976298]
+position = Vector2(-1, 0)
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_oqwge")
+
+[node name="Visual" type="Node2D" parent="." unique_id=2035425634]
+
+[node name="Placeholder" type="ColorRect" parent="Visual" unique_id=396551757]
+offset_left = -6.0
+offset_top = -12.0
+offset_right = 6.0
+color = Color(1, 0, 1, 1)
+
+[node name="Sprite" type="Sprite2D" parent="Visual" unique_id=380773847]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1095101133]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_kbsu4")

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dsc4wjwp28m3"]
+
+[ext_resource type="Script" uid="uid://fw18vgyon5np" path="res://Base location/scripts/player/PlayerController.cs" id="1_tqpra"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2msso"]
+size = Vector2(12, 8)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2msso"]
+radius = 28.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1899094525 node_paths=PackedStringArray("InteractionArea", "PromptLabel")]
+collision_layer = 2
+script = ExtResource("1_tqpra")
+InteractionArea = NodePath("InteractionArea")
+PromptLabel = NodePath("Label")
+
+[node name="Visual" type="Node2D" parent="." unique_id=444813560]
+
+[node name="Placeholder" type="ColorRect" parent="Visual" unique_id=1951880012]
+offset_left = -8.0
+offset_top = -24.0
+offset_right = 8.0
+
+[node name="Sprite" type="Sprite2D" parent="Visual" unique_id=26668930]
+position = Vector2(0, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=586284282]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_2msso")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1795580129]
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1580443280]
+position = Vector2(0, -12)
+shape = SubResource("CircleShape2D_2msso")
+
+[node name="Label" type="Label" parent="." unique_id=2095052551]
+offset_left = -60.0
+offset_top = -52.0
+offset_right = 60.0
+offset_bottom = -29.0
+horizontal_alignment = 1
